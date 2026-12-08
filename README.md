@@ -3,5 +3,6 @@ This is a working repository of a sample TLS enabled browser for Windows CE
 
 - Tested to work on Sigmarion 3.
 - Built using AI (Muse)
+- .exe for Jornada 720 should be available soon (now under test)
 
 (C)Tsubasa Kato 2026/12/6
