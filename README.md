@@ -1,7 +1,7 @@
 # Hawk
 This is a working repository of a sample TLS enabled browser for Windows CE
 
-- Tested to work on Sigmarion 3.
+- Tested to work on Sigmarion 3. (under binary)
 - Built using AI (Muse)
 - .exe for Jornada 720 should be available soon (now under test)
 
