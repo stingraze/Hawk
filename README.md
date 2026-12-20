@@ -2,7 +2,7 @@
 This is a working repository of a sample TLS enabled browser for Windows CE
 
 - Tested to work on Sigmarion 3 (Japanese Windows CE.NET 4.1 device) . (under binary)
-- Latest source code under latest folder. (12/19/2026 21:35PM JST)
+- Latest source code under latest folder. (12/20/2026 13:33PM JST)
 - Built using AI (Muse)
 - .exe for Jornada 720 is available in binary folder.
 
